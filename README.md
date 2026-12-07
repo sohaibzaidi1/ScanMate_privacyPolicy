@@ -1,1 +1,0 @@
-# ScanMate_privacyPolicy
